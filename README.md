@@ -35,7 +35,7 @@ The `Drone` class models all relevant physics of a quadrotor:
 ## Project structure
 
 ```
-03_drone_autopilot/
+drone-autopilot-pd/
 ├── drone.py           # Drone class: dynamics, rotation matrices, autopilot loops
 ├── simulateDrone.py   # Simulation loop, initial conditions, reference targets
 └── requirements.txt
